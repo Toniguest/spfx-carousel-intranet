@@ -1,0 +1,52 @@
+.root {
+  width: 100%;
+  color: #fff;
+
+  /* Side */
+  --sidePreviewGap: 6px;
+  --sidePreviewW: 300px;
+  --sidePreviewSize: 300px;
+
+  /* Viewport tokens (NECESSARI) */
+  --carouselMinH: clamp(260px, 24vw, 350px);
+  --titleSize: clamp(28px, 3.2vw, 44px);
+  --descSize: clamp(12px, 1.35vw, 14px);
+  --contentPadX: clamp(16px, 2.2vw, 26px);
+  --contentPadTop: clamp(56px, 6vw, 72px);
+  --contentPadBottom: clamp(56px, 6vw, 72px);
+  --ctaH: clamp(30px, 2.6vw, 34px);
+
+  --viewportMinW: 620px; /* alza/abbassa qui */
+  --sideMinW: 220px;
+
+  /* Derivati (pill/dots/nav) */
+  --pillH: clamp(22px, calc(var(--sidePreviewSize) * 0.11), 28px);
+  --pillFont: clamp(11px, calc(var(--sidePreviewSize) * 0.048), 12px);
+  --pillPadX: clamp(10px, calc(var(--sidePreviewSize) * 0.05), 12px);
+  --navIcon: clamp(14px, calc(var(--sidePreviewSize) * 0.07), 18px);
+  --dotSize: clamp(5px, calc(var(--sidePreviewSize) * 0.03), 7px);
+
+  .frame {
+    width: 100%;
+    display: grid;
+    align-items: center;
+    column-gap: var(--sidePreviewGap);
+  }
+
+  .frameBoth {
+    grid-template-columns:
+      300px
+      minmax(var(--viewportMinW), 1fr)
+      300px;
+  }
+
+  .frameRightOnly {
+    grid-template-columns:
+      minmax(var(--viewportMinW), 1fr)
+      300px;
+  }
+
+  .frameNone {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

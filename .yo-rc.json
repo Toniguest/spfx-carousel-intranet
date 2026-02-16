@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "spfx-carousel-intranet",
+    "libraryId": "96209ff1-6058-494c-9b8a-62057fba027f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-carousel-intranet",
+    "solutionShortDescription": "spfx-carousel-intranet description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
